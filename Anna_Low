@@ -1,0 +1,165 @@
+while True:  # jocul se repeta la final daca vrei
+    print("\nBine ai venit in jocul cu 2 usi!")
+    print("Trebuie sa treci prin toate camerele ca sa gasesti comoara!")
+    reincepe_jocul = False
+    iesire = False
+
+    # --- CAMERA 1 - ROSIE ---
+    while True:
+        print("\n--- CAMERA ROSIE ---")
+        print("Ai 2 usi: Rosie si Albastra")
+        usa = input("Ce usa alegi? Scrie rosie sau albastra: ")
+
+        if usa == "rosie":
+            print("Pe usa rosie scrie: 2 * 3 = ?")
+            raspuns = input("Cat face? ")
+            corect = raspuns == "6"
+        elif usa == "albastra":
+            print("Pe usa albastra scrie: 4 * 2 = ?")
+            raspuns = input("Cat face? ")
+            corect = raspuns == "8"
+        else:
+            print("Nu exista usa asta!")
+            corect = False
+
+        if corect:
+            print("Intri in urmatoarea camera! 🎉")
+            break
+        else:
+            print("Gresit! Usa ramane inchisa.")
+            alegere = input("Vrei sa incerci din nou? Scrie da / reincepe / nu: ")
+            if alegere == "da":
+                continue
+            elif alegere == "reincepe":
+                reincepe_jocul = True
+                break
+            else:
+                iesire = True
+                break
+
+    if reincepe_jocul:
+        continue
+    if iesire:
+        break
+
+    # --- CAMERA 2 - IARNA ---
+    while True:
+        print("\n--- CAMERA DE IARNA ---")
+        print("Ai 2 usi: Alba si Verde")
+        usa = input("Ce usa alegi? Scrie alba sau verde: ")
+
+        if usa == "alba":
+            print("Pe usa alba scrie: 3 * 3 = ?")
+            raspuns = input("Cat face? ")
+            corect = raspuns == "9"
+        elif usa == "verde":
+            print("Pe usa verde scrie: 2 * 5 = ?")
+            raspuns = input("Cat face? ")
+            corect = raspuns == "10"
+        else:
+            print("Nu exista usa asta!")
+            corect = False
+
+        if corect:
+            print("Intri in urmatoarea camera! ☕")
+            break
+        else:
+            print("Gresit! Usa ramane inchisa.")
+            alegere = input("Vrei sa incerci din nou? Scrie da / reincepe / nu: ")
+            if alegere == "da":
+                continue
+            elif alegere == "reincepe":
+                reincepe_jocul = True
+                break
+            else:
+                iesire = True
+                break
+
+    if reincepe_jocul:
+        continue
+    if iesire:
+        break
+
+    # --- CAMERA 3 - BOMBOANE ---
+    while True:
+        print("\n--- CAMERA CU BOMBOANE ---")
+        print("Ai 2 usi: Roz si Galbena")
+        usa = input("Ce usa alegi? Scrie roz sau galbena: ")
+
+        if usa == "roz":
+            print("Pe usa roz scrie: 2 * 2 = ?")
+            raspuns = input("Cat face? ")
+            corect = raspuns == "4"
+        elif usa == "galbena":
+            print("Pe usa galbena scrie: 3 * 4 = ?")
+            raspuns = input("Cat face? ")
+            corect = raspuns == "12"
+        else:
+            print("Nu exista usa asta!")
+            corect = False
+
+        if corect:
+            print("Intri in urmatoarea camera! 🍬")
+            break
+        else:
+            print("Gresit! Usa ramane inchisa.")
+            alegere = input("Vrei sa incerci din nou? Scrie da / reincepe / nu: ")
+            if alegere == "da":
+                continue
+            elif alegere == "reincepe":
+                reincepe_jocul = True
+                break
+            else:
+                iesire = True
+                break
+
+    if reincepe_jocul:
+        continue
+    if iesire:
+        break
+
+    # --- CAMERA 4 - PIRATI ---
+    while True:
+        print("\n--- CAMERA PIRATILOR ---")
+        print("Ai 2 usi: Maro si Neagra")
+        usa = input("Ce usa alegi? Scrie maro sau neagra: ")
+
+        if usa == "maro":
+            print("Pe usa maro scrie: 1 * 5 = ?")
+            raspuns = input("Cat face? ")
+            corect = raspuns == "5"
+        elif usa == "neagra":
+            print("Pe usa neagra scrie: 5 * 3 = ?")
+            raspuns = input("Cat face? ")
+            corect = raspuns == "15"
+        else:
+            print("Nu exista usa asta!")
+            corect = False
+
+        if corect:
+            print("Ai gasit comoara! 🏴‍☠️")
+            break
+        else:
+            print("Gresit! Usa ramane inchisa.")
+            alegere = input("Vrei sa incerci din nou? Scrie da / reincepe / nu: ")
+            if alegere == "da":
+                continue
+            elif alegere == "reincepe":
+                reincepe_jocul = True
+                break
+            else:
+                iesire = True
+                break
+
+    if reincepe_jocul:
+        continue
+    if iesire:
+        break
+
+    # --- SFARSIT ---
+    din_nou = input("\nVrei sa mai joci o data? Scrie da / nu: ")
+    if din_nou == "da":
+        continue
+    else:
+        print("Pa pa! Ne vedem la urmatoarea comoara! 👋")
+        break
