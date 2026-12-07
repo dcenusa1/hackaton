@@ -1,25 +1,26 @@
 while True:  # jocul se repeta la final daca vrei
-    print("\nBine ai venit in jocul cu 2 usi!")
+    print("\nBine ai venit la vanatoarea de comori!")
     print("Trebuie sa treci prin toate camerele ca sa gasesti comoara!")
     reincepe_jocul = False
     iesire = False
 
-    # --- CAMERA 1 - ROSIE ---
+    # --- Problema 1 ---
     while True:
-        print("\n--- CAMERA ROSIE ---")
-        print("Ai 2 usi: Rosie si Albastra")
-        usa = input("Ce usa alegi? Scrie rosie sau albastra: ")
+        print("O hartă desenată pe marginea paginii îți arată două scări secrete în spatele rafturilor: una coboară spre Subsolul Întunecat, iar alta urcă spre Turnul cu Ceas.")
+        print("\n--- Problema 1 ---")
+        print("Ai 2 drumuri: Subsol si Turn")
+        drum = input("Ce drum alegi? Scrie subsol sau turn: ")
 
-        if usa == "rosie":
-            print("Pe usa rosie scrie: 2 * 3 = ?")
-            raspuns = input("Cat face? ")
+        if drum == "subsol":
+            print("Pe un biletel scrie, raspunde corect la intrebare ca sa primesti cheia: 2 * 3 = ?")
+            raspuns = input("Cat face?  ")
             corect = raspuns == "6"
-        elif usa == "albastra":
-            print("Pe usa albastra scrie: 4 * 2 = ?")
-            raspuns = input("Cat face? ")
-            corect = raspuns == "8"
+        elif drum == "turn":
+            print("Pe un biletel scrie, raspunde corect la intrebare ca sa primesti cheia: 5 * 2 = ?")
+            raspuns = input("cat face?  ")
+            corect = raspuns == "10"
         else:
-            print("Nu exista usa asta!")
+            print("Nu exista drumul acesta asta!")
             corect = False
 
         if corect:
@@ -44,24 +45,24 @@ while True:  # jocul se repeta la final daca vrei
 
     # --- CAMERA 2 - IARNA ---
     while True:
-        print("\n--- CAMERA DE IARNA ---")
-        print("Ai 2 usi: Alba si Verde")
-        usa = input("Ce usa alegi? Scrie alba sau verde: ")
+        print("\n--- Problema 2 ---")
+        print("Ai ajuns la 2 cufere, unul alb si unul verde")
+        cufar = input("Ce cufar alegi : ")
 
-        if usa == "alba":
-            print("Pe usa alba scrie: 3 * 3 = ?")
+        if cufar == "alb":
+            print("Pe cufarul alb scrie: 3 * 3 = ?")
             raspuns = input("Cat face? ")
             corect = raspuns == "9"
-        elif usa == "verde":
-            print("Pe usa verde scrie: 2 * 5 = ?")
+        elif cufar == "verde":
+            print("Pe cufarul verde scrie: 2 * 5 = ?")
             raspuns = input("Cat face? ")
             corect = raspuns == "10"
         else:
-            print("Nu exista usa asta!")
+            print("Nu exista cufarul acesta!")
             corect = False
 
         if corect:
-            print("Intri in urmatoarea camera! ☕")
+            print("Ai primit cheia si Intri in urmatoarea camera! ☕")
             break
         else:
             print("Gresit! Usa ramane inchisa.")
