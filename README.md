@@ -1,4 +1,4 @@
-# hackaton
+# Hackaton
 # Vânătoarea de comori
 # Funcținalități:
 #   Alegerea dificultății:
