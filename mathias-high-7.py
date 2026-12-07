@@ -1,0 +1,8 @@
+print("===================")
+print("Ai intrat in următoarea cameră.")
+print(" In fața ta sunt 3 uși: ")
+print("Una care te duce în camera următoare,")
+print(" alta care te duce la Polul Nord,")
+print(" iar alta care te duce in mijlocol pământului.")
+print("Pe cele trei uși sunt niște semne.")
+print("")
